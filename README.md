@@ -170,6 +170,18 @@ kaolaode://connect?host=203.0.113.10&user=ec2-user&port=22&key=/Users/you/.ssh/m
 
 ---
 
+## 支持项目
+
+「犒劳德」个人版完全免费自用。如果这款工具帮你省下了大量折腾时间、用得顺手，欢迎顺手点一个 **Star**，或者在爱发电自愿请作者喝杯咖啡，支持项目持续维护与适配新版本：
+
+<p>
+  <a href="https://ifdian.net/a/kaolaode">
+    <img src="https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E8%AF%B7%E4%BD%9C%E8%80%85%E5%96%9D%E6%9D%AF%E5%92%96%E5%95%A1-946ce6?style=for-the-badge&logoColor=white" alt="在爱发电请作者喝杯咖啡" />
+  </a>
+</p>
+
+---
+
 ## 使用许可与声明
 
 - **个人免费自用**：本软件免费提供给个人用户下载并连接至本人自有的远端服务器使用。
