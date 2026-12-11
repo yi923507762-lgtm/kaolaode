@@ -9,12 +9,16 @@
     <a href="https://github.com/yi923507762-lgtm/kaolaode/releases/latest">
       <img src="https://img.shields.io/github/v/release/yi923507762-lgtm/kaolaode?style=for-the-badge&color=d97757&label=Download%20DMG&labelColor=1c1a19" alt="Download DMG" />
     </a>
+    <a href="GUIDE.md">
+      <img src="https://img.shields.io/badge/20%E5%88%86%E9%92%9F%E4%BF%9D%E5%A7%86%E7%BA%A7%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B-GUIDE.md-2b6cb0?style=for-the-badge&labelColor=1c1a19" alt="20分钟保姆级部署教程" />
+    </a>
     <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20%2F%20Intel-1c1a19?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
     <a href="LICENSE">
       <img src="https://img.shields.io/badge/License-Personal%20Use%20Only-1c1a19?style=for-the-badge" alt="Personal Use Only" />
     </a>
   </p>
   <p>
+    <a href="GUIDE.md"><strong>保姆级部署教程</strong></a> &nbsp;·&nbsp;
     <a href="#界面一览">界面一览</a> &nbsp;·&nbsp;
     <a href="#核心特性">核心特性</a> &nbsp;·&nbsp;
     <a href="#架构说明">架构说明</a> &nbsp;·&nbsp;
@@ -124,7 +128,9 @@ flowchart LR
 
 ### 1. 下载安装
 
-前往 [GitHub Releases](https://github.com/yi923507762-lgtm/kaolaode/releases/latest) 下载最新的 `犒劳德-0.25.0-macOS.dmg`，打开后将 **犒劳德.app** 拖入 `应用程序`。
+前往 [GitHub Releases](https://github.com/yi923507762-lgtm/kaolaode/releases/latest) 下载最新的 `Kaolaode-0.25.0-macOS.dmg`，打开后将 **犒劳德.app** 拖入 `应用程序`。
+
+> 还没搭好远端云端 Claude？直接看 [**20 分钟保姆级部署教程（附一条龙提示词）**](GUIDE.md)，复制一段提示词交给本地 Agent 即可自动搭好并生成一键接入码。
 
 > 首次打开若 macOS 提示“无法验证开发者”，右键应用选择 **打开**，或在 **系统设置 → 隐私与安全性** 点击 **仍要打开** 即可。
 
